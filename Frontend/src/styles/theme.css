@@ -1,0 +1,35 @@
+:root {
+  /* Backgrounds */
+  --bg-dark: #0a0e1a;
+  --bg-purple: #1a0b2e;
+  --bg-navy: #12101f;
+  --brand-gradient: linear-gradient(135deg, #1a0b2e 0%, #12101f 45%, #0a0e1a 100%);
+  --card-bg: #14131f;
+  --card-border: rgba(255, 255, 255, 0.08);
+
+  /* Accents */
+  --accent-blue: #5b8def;
+  --accent-blue-soft: rgba(91, 141, 239, 0.12);
+
+  /* Text */
+  --text-white: #ffffff;
+  --text-muted: #9ca3af;
+  --text-faint: #6b7280;
+
+  /* Buttons */
+  --btn-bg: #ffffff;
+  --btn-text: #0a0e1a;
+  --btn-hover: #e5e7eb;
+
+  /* Radius & Shadow */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+  --shadow-glow: 0 8px 30px rgba(91, 141, 239, 0.15);
+
+  /* Spacing */
+  --space-sm: 12px;
+  --space-md: 24px;
+  --space-lg: 48px;
+}

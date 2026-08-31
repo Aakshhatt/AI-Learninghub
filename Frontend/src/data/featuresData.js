@@ -1,0 +1,118 @@
+const featuresData = [
+  {
+    slug: "personalized-roadmap",
+    icon: "🗺️",
+    tag: "PLAN",
+    title: "Personalized Roadmap",
+    shortDescription: "Get a step-by-step learning path based on your career goal, current knowledge, and available study time.",
+    heroText: "Stop guessing what to learn next. Get a roadmap built entirely around your goal, your current skill level, and how much time you actually have.",
+    benefits: [
+      "Learning path built from your specific career goal, not a generic course list",
+      "Adjusts automatically as your available study time changes",
+      "Breaks big goals into weekly, achievable milestones",
+      "Shows exactly why each step matters for your target role",
+    ],
+    steps: [
+      { title: "Tell us your goal", description: "Describe your target career or skill in plain language." },
+      { title: "Share your current level", description: "Let the AI know what you already know so it skips what you don't need." },
+      { title: "Get your roadmap", description: "Receive a structured, milestone-based path you can follow at your own pace." },
+    ],
+  },
+  {
+    slug: "skill-gap-analysis",
+    icon: "🎯",
+    tag: "ANALYZE",
+    title: "Skill Gap Analysis",
+    shortDescription: "Identify your strengths and discover the important skills you need to develop for your target career.",
+    heroText: "Know exactly where you stand. See your strong skills, your gaps, and what to prioritize next — no more guesswork.",
+    benefits: [
+      "Clear breakdown of skills you already have vs. skills you need",
+      "Priority ranking so you focus on the highest-impact gaps first",
+      "Benchmarked against real requirements for your target role",
+      "Updates as you complete more of your roadmap",
+    ],
+    steps: [
+      { title: "Assess your skills", description: "Answer a few quick questions or import what you already know." },
+      { title: "See your gap map", description: "Visualize exactly which skills are missing for your goal." },
+      { title: "Close the gaps", description: "Get suggested resources for each missing skill, ranked by priority." },
+    ],
+  },
+  {
+    slug: "smart-course-recommendations",
+    icon: "📚",
+    tag: "LEARN",
+    title: "Smart Course Recommendations",
+    shortDescription: "Find relevant courses, topics, and learning resources according to your roadmap and skill gaps.",
+    heroText: "Stop scrolling through hundreds of courses. Get resources matched precisely to what your roadmap says you need next.",
+    benefits: [
+      "Recommendations tied directly to your current roadmap step",
+      "Filters out content you've already mastered",
+      "Mix of free and paid resources, ranked by relevance",
+      "Updates as your skill gaps close",
+    ],
+    steps: [
+      { title: "Reach a roadmap step", description: "As you progress, each milestone unlocks its own resource list." },
+      { title: "Pick what fits you", description: "Choose from curated courses, articles, and practice projects." },
+      { title: "Track completion", description: "Mark resources done and move to the next recommended step." },
+    ],
+  },
+  {
+    slug: "career-guidance",
+    icon: "💼",
+    tag: "CAREER",
+    title: "Career Guidance",
+    shortDescription: "Explore career paths, required skills, projects, and practical steps toward your professional goals.",
+    heroText: "See the full picture of your target career — what it actually takes, what projects matter, and how to get there.",
+    benefits: [
+      "Clear overview of what different career paths actually require",
+      "Suggested portfolio projects that recruiters value",
+      "Realistic timelines based on your current pace",
+      "Practical next-step guidance, not vague advice",
+    ],
+    steps: [
+      { title: "Explore paths", description: "Compare career directions related to your interests and skills." },
+      { title: "See requirements", description: "Understand exactly what skills and projects each path needs." },
+      { title: "Get a plan", description: "Receive practical steps to move toward your chosen path." },
+    ],
+  },
+  {
+    slug: "ai-learning-assistant",
+    icon: "🤖",
+    tag: "ASSIST",
+    title: "AI Learning Assistant",
+    shortDescription: "Get personalized explanations, learning suggestions, and guidance whenever you need help.",
+    heroText: "Stuck on a concept at midnight? Your AI assistant explains things your way, whenever you need it.",
+    benefits: [
+      "Explanations adapted to your current skill level",
+      "Available anytime, no waiting for office hours",
+      "Suggests what to learn next based on your questions",
+      "Breaks down complex topics into simple steps",
+    ],
+    steps: [
+      { title: "Ask a question", description: "Type what you're stuck on, in your own words." },
+      { title: "Get a tailored answer", description: "Receive an explanation matched to your learning level." },
+      { title: "Keep moving", description: "Get suggested next steps so you don't lose momentum." },
+    ],
+  },
+  {
+    slug: "progress-tracking",
+    icon: "📈",
+    tag: "TRACK",
+    title: "Progress Tracking",
+    shortDescription: "Track completed topics, skills, milestones, and roadmap progress as you continue learning.",
+    heroText: "See how far you've come. Every topic, every milestone, every skill — tracked in one place.",
+    benefits: [
+      "Visual progress across your entire roadmap",
+      "Streak tracking to help you stay consistent",
+      "Milestone history so you can see real growth over time",
+      "Clear view of what's left before you reach your goal",
+    ],
+    steps: [
+      { title: "Complete topics", description: "Mark topics and skills done as you work through your roadmap." },
+      { title: "Watch progress build", description: "See your overall percentage and streak update in real time." },
+      { title: "Stay motivated", description: "Review milestones and achievements to keep your momentum going." },
+    ],
+  },
+];
+
+export default featuresData;
